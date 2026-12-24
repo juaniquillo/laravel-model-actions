@@ -5,7 +5,13 @@ All notable changes to `laravel-model-actions` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [v0.3.0] - 2026-12-24
+
+### Changed (breaking)
+
+- Requires PHP `^8.4` (PHP 8.3 is no longer supported).
+- Requires `juaniquillo/crud-assistant: ^0.4.0`.
+- Modernized the source with Rector's PHP 8.4 rule set.
 
 ## [v0.2.0] - 2026-11-20
 

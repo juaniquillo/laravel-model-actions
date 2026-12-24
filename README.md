@@ -3,12 +3,12 @@
 [![CI](https://github.com/juaniquillo/laravel-model-actions/actions/workflows/ci.yml/badge.svg)](https://github.com/juaniquillo/laravel-model-actions/actions/workflows/ci.yml)
 [![Latest Version](https://img.shields.io/github/release/juaniquillo/laravel-model-actions.svg)](https://github.com/juaniquillo/laravel-model-actions/releases)
 [![License](https://img.shields.io/github/license/juaniquillo/laravel-model-actions.svg)](LICENSE.md)
-[![PHP](https://img.shields.io/badge/php-%5E8.3-777bb4.svg)](https://www.php.net)
+[![PHP](https://img.shields.io/badge/php-%5E8.4-777bb4.svg)](https://www.php.net)
 [![Laravel](https://img.shields.io/badge/laravel-12%7C13-ff2d20.svg)](https://laravel.com)
 
 ## Requirements
 
-- PHP `^8.3`
+- PHP `^8.4`
 - Laravel `12` or `13` (used by Testbench; the package itself requires `illuminate/contracts`,
   `illuminate/database`, `illuminate/support` and `fakerphp/faker`)
 
