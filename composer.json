@@ -28,12 +28,12 @@
         }
     ],
     "require": {
-        "php": "^8.3",
+        "php": "^8.4",
         "fakerphp/faker": "^1.24",
         "illuminate/contracts": "^12.0||^13.0",
         "illuminate/database": "^12.0||^13.0",
         "illuminate/support": "^12.0||^13.0",
-        "juaniquillo/crud-assistant": "^0.3.0"
+        "juaniquillo/crud-assistant": "^0.4.0"
     },
     "require-dev": {
         "larastan/larastan": "^3.9",
@@ -78,7 +78,7 @@
         "rector": "vendor/bin/rector process",
         "rector:check": "vendor/bin/rector process --dry-run",
         "test:unit": "@php bin/pest.php",
-        "test:types": "vendor/bin/pest --type-coverage --min=100",
+        "test:types": "@php -d memory_limit=1G vendor/bin/pest --type-coverage --min=100",
         "qa": [
             "@analyse",
             "@rector:check",
